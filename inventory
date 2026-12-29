@@ -1,3 +1,4 @@
 [hosts]
+master1 ansible_host=192.168.31.149
 member1 ansible_host=192.168.31.150
-member2 ansible_host=192.168.31.152
+member2 ansible_host=192.168.31.151
