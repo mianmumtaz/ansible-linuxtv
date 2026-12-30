@@ -1,0 +1,8 @@
+---
+- hosts: all
+  become: true
+  tasks:
+
+  - name: Installing Chocobo
+    apt:
+      name: chocobo

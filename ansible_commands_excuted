@@ -1,0 +1,7 @@
+AdHoc Commands
+ansible all --key-file ~/.ssh/ansible -i inventory -m ping
+  ansible all -m ping
+  ansible all --list-hosts
+  echo 'export PYTHONWARNINGS="ignore:DSA is deprecated"' >> ~/.bashrc && source ~/.bashrc
+  ansible all -m  gather_facts
+
